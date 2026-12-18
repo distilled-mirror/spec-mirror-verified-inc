@@ -1,0 +1,10 @@
+{
+  "source": "https://docs.verified.inc/reference/api",
+  "pages": [
+    "authentication",
+    "endpoints",
+    "environments",
+    "errors",
+    "types"
+  ]
+}
