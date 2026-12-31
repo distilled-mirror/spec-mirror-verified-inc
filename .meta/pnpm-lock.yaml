@@ -167,11 +167,11 @@ importers:
   .:
     dependencies:
       '@typescript/native-preview':
-        specifier: latest
+        specifier: 7.0.0-dev.20260707.2
         version: 7.0.0-dev.20260707.2
     devDependencies:
       '@types/node':
-        specifier: ^24.0.0
+        specifier: 24.19.5
         version: 24.19.5
       oxfmt:
         specifier: 0.21.0
